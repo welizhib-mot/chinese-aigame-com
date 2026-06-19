@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://welizhib-mot.github.io/chinese-aigame-com/sitemap.xml
